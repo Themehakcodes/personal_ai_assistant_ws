@@ -1,0 +1,8 @@
+flask
+flask-socketio
+python-dotenv
+eventlet
+transformers
+sentence-transformers
+torch
+faiss-cpu
